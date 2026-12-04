@@ -8,7 +8,7 @@ Every answer is a real symbol from the repo, and a verifier guarantees the puzzl
 
 ![Crossbones landing page](screenshots/landing.png)
 *The landing page: paste any public Python repo, or try an example.*
-
+ 
 ![Solving the click puzzle](screenshots/click.png)
 *Solving a clue reveals where the symbol lives, down to the file and line.*
 
