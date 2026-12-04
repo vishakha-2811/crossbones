@@ -59,7 +59,7 @@ Property-based tests use `hypothesis` (tests only). Everything else is standard 
 python -m pip install hypothesis
 python -m unittest discover tests
 ```
-
+ 
 ## How Kiro was used
 - **Spec-driven development** (`.kiro/specs/`): requirements, design and a 13-step task list, all complete. Kiro built the placer, the verifier and their tests from the task list, run in batches in Supervised mode.
 - **Steering** (`.kiro/steering/`): project rules that kept Kiro on a standard-library, unittest-only, "answers must be real symbols" track. We later allowed `hypothesis` in `tests/` only, for property-based testing.
